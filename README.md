@@ -3,6 +3,7 @@ About lsst-documenteer-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/lsst-documenteer-feedstock/blob/main/LICENSE.txt)
 
+
 About lsst-documenteer
 ----------------------
 
@@ -15,6 +16,7 @@ Summary: Documenteer provides tools, extensions, and configurations for Vera Rub
 Development: https://github.com/lsst-sqre/documenteer
 
 Documentation: https://documenteer.lsst.io/
+
 About lsst-documenteer-guide
 ----------------------------
 
@@ -27,6 +29,7 @@ Summary: Meta package for Rubin Observatory LSST technical note projects.
 Development: https://github.com/lsst-sqre/documenteer
 
 Documentation: https://documenteer.lsst.io/
+
 About lsst-documenteer-pipelines
 --------------------------------
 
@@ -39,6 +42,7 @@ Summary: Meta package for Rubin Observatory LSST Science Pipelines documentation
 Development: https://github.com/lsst-sqre/documenteer
 
 Documentation: https://documenteer.lsst.io/
+
 About lsst-documenteer-technote
 -------------------------------
 
